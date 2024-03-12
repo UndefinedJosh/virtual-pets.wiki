@@ -1,22 +1,5 @@
 # virtual_pet.Core.Entity.Common
 
-## ItemBase
-
-### Description
-The `ItemBase` class serves as a base class for all items in the game. It provides properties and methods common to all items, such as name, description, count, and usage.
-
-### Properties
-- `Name`: Abstract property representing the name of the item.
-- `Description`: Abstract property representing the description of the item.
-- `Count`: Property representing the quantity of the item.
-  
-### Methods
-- `AddItem(int amount)`: Increases the count of the item by the specified amount.
-- `RemoveItem(int amount)`: Decreases the count of the item by the specified amount.
-- `UseItem(PetBase targetPet)`: Abstract method to use the item on a pet.
-- `DisplayItemInfo()`: Abstract method to display information about the item.
-- `ApplyEffect(PetBase targetPet)`: Abstract method to apply the item's effect on a pet.
-
 ## PetBase
 
 ### Description
@@ -49,3 +32,20 @@ The `PetBase` class represents a base class for all pets in the game. It provide
 - `CheckLevelUp()`: Checks if the pet has gained enough experience to level up.
 - `GetPetType()`: Abstract method to get the type of the pet.
 - `UseAbility()`: Abstract method to use the pet's ability.
+
+## ItemBase
+
+### Description
+The `ItemBase` class serves as a base class for all items in the game. It provides properties and methods common to all items, such as name, description, count, and usage.
+
+### Properties
+- `Name`: Abstract property representing the name of the item.
+- `Description`: Abstract property representing the description of the item.
+- `Count`: Property representing the quantity of the item.
+  
+### Methods
+- `AddItem(int amount)`: Increases the count of the item by the specified amount.
+- `RemoveItem(int amount)`: Decreases the count of the item by the specified amount.
+- `UseItem(PetBase targetPet)`: Abstract method to use the item on a pet.
+- `DisplayItemInfo()`: Abstract method to display information about the item.
+- `ApplyEffect(PetBase targetPet)`: Abstract method to apply the item's effect on a pet.
