@@ -1,7 +1,7 @@
 # Virtual Pets
 
 ## Description
-A virtual pet simulation game implemented in C#.
+A virtual pet simulation game implemented in C# using .NET 7.
 
 ## Features
 - Create and manage virtual pets.
