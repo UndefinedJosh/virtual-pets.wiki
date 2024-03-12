@@ -24,6 +24,21 @@ The `LevelBase` class serves as a base class for different game levels. It provi
 - `StartFight()`: Abstract method to start a fight in the level.
 - `VisitShop()`: Abstract method to visit a shop in the level.
 
+# virtual_pet.Core.Level.Generator
+
+## EventGenerator
+
+### Description
+The `EventGenerator` class generates random events for game levels. It provides a method to generate a random event from a predefined set of events.
+
+### Properties
+- `random`: Static instance of `Random` for generating random numbers.
+
+### Methods
+- `GenerateRandomEvent()`: Generates a random event from the available event types.
+
+# virtual_pet.Core.Level.Enums
+
 ## BiomeType
 
 ### Description
