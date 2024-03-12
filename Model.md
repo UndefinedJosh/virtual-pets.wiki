@@ -1,4 +1,4 @@
-# virtual_pet.Core.Model Namespace
+# virtual_pet.Core.Model
 
 ## ShopModel
 
