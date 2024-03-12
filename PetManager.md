@@ -11,7 +11,7 @@ The `PetManager` class is responsible for managing pet-related operations, inclu
 
 ### Methods
 - `SavePet(PetBase pet)`: Saves a pet to the player's list of pets.
-- `UpdateExistingPet(PetBase existingPet, PetBase newPet)`: Updates the stats of an existing pet with the stats of a new pet.
+- `UpdateExistingPet(PetBase existingPet, PetBase newPet)`: Updates the stats of an existing pet.
 - `LoadPet(string name)`: Loads a pet from the player's list of pets based on its name.
 - `GetPets()`: Retrieves the list of the player's pets.
 - `CreateNewPetInstance(string name, string petType)`: Creates a new instance of a pet based on its name and type.
