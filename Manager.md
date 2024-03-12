@@ -1,4 +1,4 @@
-# virtual_pet.Core.Manager Namespace
+# virtual_pet.Core.Manager
 
 ## CombatManager
 
