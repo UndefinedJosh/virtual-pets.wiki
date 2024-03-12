@@ -1,4 +1,4 @@
-# PetBase Class
+# PetBase
 
 The `PetBase` class represents the base entity for virtual pets.
 
