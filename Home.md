@@ -11,8 +11,8 @@ Virtual Pets is a virtual pet simulation game developed in C# using .NET 7. It a
 - Custom console menu implementation for a user-friendly interface.
 
 ## Project Structure
-- `virtual_pet.Core`: Core functionality and entities.
 - `virtual_pet.Application`: Application layer and user interface.
+- `virtual_pet.Core`: Core functionality and entities.
 - `virtual_pet.Core.Managers`: Managers for pets, inventory, etc.
 - `virtual_pet.Core.Entities`: Common entities like pets, items, etc.
 - `virtual_pet.Core.Menu`: Custom console menu implementation.
