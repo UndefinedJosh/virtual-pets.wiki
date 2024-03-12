@@ -4,8 +4,6 @@
 The `CombatManager` class is responsible for managing combat scenarios between pets. It handles player input during fights, executes player and enemy turns, calculates damage, and updates pet stats based on the outcome of the battle.
 
 ### Properties
-- `petManager`: Instance of `PetManager` for managing pet-related operations.
-- `inventoryManager`: Instance of `InventoryManager` for managing the player's inventory.
 - `items`: List of `ItemBase` representing the available items in the game.
 - `random`: Instance of `Random` for generating random numbers.
 
