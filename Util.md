@@ -1,5 +1,4 @@
-# virtual_pet.Core.Util Namespace
-
+# virtual_pet.Core.Util
 ## ItemConverter
 
 ### Description
